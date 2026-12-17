@@ -26,7 +26,7 @@ A standalone, 100% offline-capable local AI chat web application built with **Sp
 
 ## Prerequisites
 
-1. **Java 21+** (or your configured JDK version)
+1. **Java 25+** (or your configured JDK version)
 2. **Ollama** installed locally on macOS (via Homebrew so it runs on demand without a background daemon):
    ```bash
    brew install ollama
